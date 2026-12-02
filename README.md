@@ -75,3 +75,5 @@ python Src/purple_christmas_tree_fixed_layout.py
 我们想用这个小荷包攒一点把新点子做出来的经费，也为以后的旅行存点钱。有合适的机会，我们也会用它支持一些自己关心的公益活动。
 
 能看到有人用这个模板做出自己的圣诞树，我们就已经很开心了。谢谢你看到这里。
+
+https://github.com/user-attachments/assets/4b4f725b-7ee3-4ce3-a0de-81e37de0b2fd
