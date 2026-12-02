@@ -17,7 +17,7 @@
 | 名字、祝福和开场字幕 | [Gifts/settings.toml](Gifts/settings.toml) |
 | 一盒的标题和留言 | 打开 `Gifts/01`，编辑 `legend.txt` 和 `message.txt` |
 | 照片或视频 | 放进该盒的 `photos`，用 `01.jpg`、`02.mov` 等文件名排序 |
-| 背景音乐 | 把 `tree-bgm.mp3` 或 `tree-bgm.wav` 放进 `Gifts` |
+| 背景音乐 | App 自带默认曲。把自己的 `tree-bgm.mp3` 或 `tree-bgm.wav` 放进 `Gifts`，重开后会优先播放这首。移走它即可恢复默认曲。 |
 
 想加一盒，就复制一个礼物盒文件夹并改成下一个编号。保存后重开 App。开启录像后，视频会保存在你自己电脑上的 `Camera` 文件夹。
 

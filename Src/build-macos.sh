@@ -32,7 +32,7 @@ with path.open("rb") as stream:
     metadata = plistlib.load(stream)
 metadata.update(
     CFBundleDisplayName="圣诞快乐圣诞树",
-    CFBundleShortVersionString="1.0.0",
+    CFBundleShortVersionString="1.0.1",
     NSCameraUsageDescription="用于在圣诞树窗口显示你的摄像头画面。摄像头画面在本机处理。",
     NSScreenCaptureUsageDescription="用于在录制圣诞树窗口时获取 Mac 播放的声音。录像保存在本机。",
     NSAudioCaptureUsageDescription="用于把 Mac 播放的声音保存到圣诞树录像中。",

@@ -1975,6 +1975,10 @@ def _music_file(directory, name):
     return None
 
 
+def _tree_music(gift_root, assets):
+    return _music_file(gift_root, "tree-bgm") or _music_file(assets / "assets", "tree-bgm")
+
+
 class SceneMusic:
     """Loop the background track and change its volume without pausing it."""
 
@@ -2639,7 +2643,7 @@ def run(quality="medium", width=WINDOW_W, height=WINDOW_H, bloom=True, intro=Tru
 
         gifts = load_gifts()
         legend_row_tex, legend_hover_tex = make_legend_panels(gifts)
-        tree_track = _music_file(gift_root, "tree-bgm")
+        tree_track = _tree_music(gift_root, assets)
 
         width, height = pg.display.get_window_size()
         drawable_scale = screen_drawable_scale(ctx, (width, height))
@@ -2874,7 +2878,7 @@ def run(quality="medium", width=WINDOW_W, height=WINDOW_H, bloom=True, intro=Tru
                             legend_row_tex.release()
                             legend_hover_tex.release()
                             legend_row_tex, legend_hover_tex = make_legend_panels(gifts)
-                            tree_track = _music_file(gift_root, "tree-bgm")
+                            tree_track = _tree_music(gift_root, assets)
                             boxes.clear()
                             cards.clear()
                             legend_hits.clear()
