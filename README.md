@@ -2,6 +2,17 @@
 
 用自己的照片、留言和音乐，做一棵可以转动、可以开礼物的圣诞树。
 
+![粉金圣诞树主画面，右侧可选择礼物盒](.github/readme/christmas-tree.png)
+
+<details>
+<summary>查看开场界面</summary>
+
+![开场的摄像头和窗口录制选项](.github/readme/launch-options.png)
+
+![鱼群、圣诞树和开场字幕](.github/readme/fish-intro.png)
+
+</details>
+
 ## 1. 打开 App
 
 [下载 Mac 可开发版](https://github.com/Ysvv666/christmas-tree-mac-template/releases/latest)。
@@ -44,4 +55,8 @@ python Src/purple_christmas_tree_fixed_layout.py
 
 </details>
 
-代码采用 [MIT](LICENSE)。示例图片的许可见 [素材归属](Src/assets/ATTRIBUTION.md)。
+## 原项目与许可
+
+本项目由 Ysvv666 在原作的粉金粒子圣诞树基础上开发，加入了礼物盒、照片墙、可自定义祝福和 macOS 摄像头与录制功能。感谢原作者 **zhufeng13579-lab**。 [原项目 Pink & Gold Galaxy Christmas Tree](https://github.com/zhufeng13579-lab/Pink-Gold-Christmas-Tree)
+
+本项目有权授权的新增代码采用 [MIT](LICENSE)。原作和第三方素材的权利归各自的权利人。 [示例素材归属](Src/assets/ATTRIBUTION.md)
