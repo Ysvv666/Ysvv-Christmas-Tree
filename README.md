@@ -28,18 +28,18 @@
 
 适用于 Apple 芯片 Mac，需 macOS 14 或更新版本。解压下载包后，双击 `ChristmasTree-Intro.app`。请让 App 和 `Gifts` 留在同一个文件夹。
 
-`Gifts` 里的 `01`、`02`、`03` 等文件夹各对应一个礼物盒，编号和右下角的标签一致。想换第一盒的照片，就把自己的照片放进 `Gifts/01/photos`，替换里面的示例图。想多加一盒，可以复制一个礼物盒文件夹并改成下一个编号，例如 `09`。也可以删掉用不到的礼物盒文件夹。
-
 ### 2. 换上自己的内容
 
-| 想改什么 | 去哪里改 |
+| **想改什么** | **去哪里改** |
 | --- | --- |
-| 名字、祝福和开场字幕 | [Gifts/settings.toml](Gifts/settings.toml) |
-| 一盒的标题和留言 | 打开 `Gifts/01`，编辑 `legend.txt` 和 `message.txt` |
+| 名字、祝福和开场字幕 | [Gifts/settings.toml](https://github.com/Ysvv666/Ysvv-Christmas-Tree/blob/main/Gifts/settings.toml) |
+| 礼物盒的标题和留言 | 打开 `Gifts/01`，编辑 `legend.txt` 和 `message.txt` |
 | 照片或视频 | 放进该盒的 `photos`，用 `01.jpg`、`02.mov` 等文件名排序 |
 | 背景音乐 | App 自带默认曲。把自己的 `tree-bgm.mp3` 或 `tree-bgm.wav` 放进 `Gifts`，重开后会优先播放这首。移走它即可恢复默认曲。 |
 
-保存后重开 App。开启录像后，视频会保存在你自己电脑上的 `Camera` 文件夹。
+`Gifts` 里的 `01`、`02`、`03` 等文件夹按编号对应右下角的礼物盒 🎁 标签。比如想换第一盒的照片，就把自己的照片放进 `Gifts/01/photos`。也可以复制一盒并改成下一个编号（如 `09`），或删除用不到的礼物盒文件夹。保存后重开 App 即可。
+
+开启录像后，视频会保存在 App 同级的 `Camera` 文件夹里。
 
 ### 3. 想改代码或自己打包
 
