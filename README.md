@@ -1,25 +1,20 @@
-# 圣诞快乐圣诞树 🎄
+# Ysvv-圣诞树 🎄
 
 用自己的照片、留言和音乐，做一棵可以转动、可以开礼物的圣诞树。
 
 ![粉金圣诞树主画面，右侧可选择礼物盒](.github/readme/christmas-tree.png)
 
-<details>
-<summary>查看开场界面</summary>
-
-![开场的摄像头和窗口录制选项](.github/readme/launch-options.png)
-
-![鱼群、圣诞树和开场字幕](.github/readme/fish-intro.png)
-
-</details>
-
 ## 1. 打开 App
 
-[下载 Mac 可开发版](https://github.com/Ysvv666/christmas-tree-mac-template/releases/latest)。
+[下载 Mac 可开发版](https://github.com/Ysvv666/Ysvv-Christmas-Tree/releases/latest)。
 
 适用于 Apple 芯片 Mac，需 macOS 14 或更新版本。解压下载包后，双击 `ChristmasTree-Intro.app`。请让 App 和 `Gifts` 留在同一个文件夹。
 
 拖动可以转树，点礼物或右下角的标签就能开盒，点照片可以放大。
+
+| 启动选项 | 鱼群开场 |
+| --- | --- |
+| ![开场的摄像头和窗口录制选项](.github/readme/launch-options.png) | ![鱼群、圣诞树和开场字幕](.github/readme/fish-intro.png) |
 
 ## 2. 换上自己的内容
 
