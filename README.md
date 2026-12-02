@@ -67,3 +67,11 @@ python Src/purple_christmas_tree_fixed_layout.py
 本项目由 Ysvv666 在原作的粉金粒子圣诞树基础上开发，加入了礼物盒、照片墙、可自定义祝福和 macOS 摄像头与录制功能。感谢原作者 **zhufeng13579-lab**。 [原项目 Pink & Gold Galaxy Christmas Tree](https://github.com/zhufeng13579-lab/Pink-Gold-Christmas-Tree)
 
 本项目有权授权的新增代码采用 [MIT](LICENSE)。原作和第三方素材的权利归各自的权利人。 [示例素材归属](Src/assets/ATTRIBUTION.md)
+
+## 如果你喜欢这棵树 🎄
+
+这棵树最初是一份送给重要的人的生日礼物。现在把它分享出来，是希望你也能用它给自己在乎的人做一份礼物。如果你觉得这个项目做得不错，欢迎给我们一起建的支付宝小荷包随心打赏。
+
+我们想用这个小荷包攒一点把新点子做出来的经费，也为以后的旅行存点钱。有合适的机会，我们也会用它支持一些自己关心的公益活动。
+
+能看到有人用这个模板做出自己的圣诞树，我们就已经很开心了。谢谢你看到这里。
