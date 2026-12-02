@@ -1,0 +1,47 @@
+# 圣诞快乐圣诞树 🎄
+
+用自己的照片、留言和音乐，做一棵可以转动、可以开礼物的圣诞树。
+
+## 1. 打开 App
+
+[下载 Mac 可开发版](https://github.com/Ysvv666/christmas-tree-mac-template/releases/latest)。
+
+适用于 Apple 芯片 Mac，需 macOS 14 或更新版本。解压下载包后，双击 `ChristmasTree-Intro.app`。请让 App 和 `Gifts` 留在同一个文件夹。
+
+拖动可以转树，点礼物或右下角的标签就能开盒，点照片可以放大。
+
+## 2. 换上自己的内容
+
+| 想改什么 | 去哪里改 |
+| --- | --- |
+| 名字、祝福和开场字幕 | [Gifts/settings.toml](Gifts/settings.toml) |
+| 一盒的标题和留言 | 打开 `Gifts/01`，编辑 `legend.txt` 和 `message.txt` |
+| 照片或视频 | 放进该盒的 `photos`，用 `01.jpg`、`02.mov` 等文件名排序 |
+| 背景音乐 | 把 `tree-bgm.mp3` 或 `tree-bgm.wav` 放进 `Gifts` |
+
+想加一盒，就复制一个礼物盒文件夹并改成下一个编号。保存后重开 App。开启录像后，视频会保存在你自己电脑上的 `Camera` 文件夹。
+
+## 3. 想改代码或自己打包
+
+打开 [Src](Src) 可以看到源码。装好 Python 3.12 和 Xcode Command Line Tools 后，在项目根目录运行：
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r Src/requirements-build.txt
+./Src/build-macos.sh
+```
+
+新 App 在 `dist`，移到 `Gifts` 旁边就能使用。
+
+<details>
+<summary>直接从源码运行</summary>
+
+```sh
+xcrun swiftc -target arm64-apple-macos14.0 -O -emit-library Src/ChristmasMedia.swift -o Src/ChristmasMedia.dylib
+python Src/purple_christmas_tree_fixed_layout.py
+```
+
+</details>
+
+代码采用 [MIT](LICENSE)。示例图片的许可见 [素材归属](Src/assets/ATTRIBUTION.md)。

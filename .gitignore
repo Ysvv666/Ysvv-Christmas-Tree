@@ -1,0 +1,14 @@
+.DS_Store
+.AppleDouble
+.venv/
+__pycache__/
+build/
+dist/
+/*.app/
+/*.zip
+/Camera/
+*.pyc
+ChristmasMedia.dylib
+ChristmasTree_*.png
+/Gifts/tree-bgm.*
+/gifts/tree-bgm.*

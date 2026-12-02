@@ -1,0 +1,12 @@
+# 修改后重新打开 App。花括号里的 sender 和 recipient 会替换成名字。
+sender = "xxx"
+recipient = "xxx"
+
+main_title = "Merry Christmas!"
+greeting = "{recipient}，圣诞快乐！"
+opening_title = "这是{sender}送给{recipient}的一颗圣诞树"
+fish_caption = "{sender}送给{recipient}的一颗圣诞树..."
+
+# 开场选择页里的默认勾选状态。也可以在每次开场前单独选择。
+camera_default = true
+record_default = true
