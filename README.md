@@ -2,7 +2,7 @@
 
 用自己的照片、留言和音乐，做一棵可以转动、可以开礼物的圣诞树。
 
-## 从抖音来的朋友，你好 👋
+**从抖音来的朋友，你好 👋**
 
 视频里的圣诞树，是我给喜欢的人做的一份生日祝福。我把它整理成了这个 **可自定义的 Mac 圣诞树模板**，你也可以用自己的照片、留言和音乐，做一份送给想祝福的人。
 
@@ -10,19 +10,25 @@
 
 ![粉金圣诞树主画面，右侧可选择礼物盒](.github/readme/christmas-tree.png)
 
-## 1. 打开 App
+| 启动选项 | 鱼群开场 |
+| --- | --- |
+| ![开场的摄像头和窗口录制选项](.github/readme/launch-options.png) | ![鱼群、圣诞树和开场字幕](.github/readme/fish-intro.png) |
+
+拖动可以转树，点礼物或右下角的标签就能开盒，点照片可以放大。
+
+| 打开礼物盒 | 放大照片 |
+| --- | --- |
+| ![打开礼物盒后的照片墙和留言](.github/readme/gift-gallery.png) | ![点击照片后的放大效果](.github/readme/photo-zoom.png) |
+
+## 使用教程
+
+### 1. 打开 App
 
 [下载 Mac 可开发版](https://github.com/Ysvv666/Ysvv-Christmas-Tree/releases/latest)。
 
 适用于 Apple 芯片 Mac，需 macOS 14 或更新版本。解压下载包后，双击 `ChristmasTree-Intro.app`。请让 App 和 `Gifts` 留在同一个文件夹。
 
-拖动可以转树，点礼物或右下角的标签就能开盒，点照片可以放大。
-
-| 启动选项 | 鱼群开场 |
-| --- | --- |
-| ![开场的摄像头和窗口录制选项](.github/readme/launch-options.png) | ![鱼群、圣诞树和开场字幕](.github/readme/fish-intro.png) |
-
-## 2. 换上自己的内容
+### 2. 换上自己的内容
 
 | 想改什么 | 去哪里改 |
 | --- | --- |
@@ -33,7 +39,7 @@
 
 想加一盒，就复制一个礼物盒文件夹并改成下一个编号。保存后重开 App。开启录像后，视频会保存在你自己电脑上的 `Camera` 文件夹。
 
-## 3. 想改代码或自己打包
+### 3. 想改代码或自己打包
 
 打开 [Src](Src) 可以看到源码。装好 Python 3.12 和 Xcode Command Line Tools 后，在项目根目录运行：
 
