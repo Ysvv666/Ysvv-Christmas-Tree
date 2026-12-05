@@ -75,4 +75,6 @@ python Src/purple_christmas_tree_fixed_layout.py
 我们想用这个小荷包攒一点类似项目的Token经费，同时也为以后的旅行以及一些公益活动存点基金。
 看到有人用这个模板制作了自己的贴纸，我们会很开心。谢谢你看到这里。
 
+<img src=".github/readme/alipay-xiaohebao.jpg" alt="支付宝小荷包二维码" width="420">
+
 https://github.com/user-attachments/assets/4b4f725b-7ee3-4ce3-a0de-81e37de0b2fd
